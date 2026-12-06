@@ -86,7 +86,14 @@
     "ft_rights": "Alle Rechte vorbehalten.",
     "legal_note": "",
     "close": "Schließen",
-    "lang_label": "Sprache"
+    "lang_label": "Sprache",
+    "xm_kicker": "Weihnachtsangebot",
+    "xm_title": "3 Stunden Haushaltsreinigung für 90 €",
+    "xm_sub": "Für Privathaushalte in Minden und Umgebung.",
+    "xm_senior": "Für Rentnerinnen und Rentner: 3 Stunden für 80 €",
+    "xm_note": "Regulärer Preis ab 35 € pro Stunde. Angebot gültig bis 31.12.2026.",
+    "xm_btn": "Angebot sichern",
+    "xm_call": "Anrufen"
   },
   "ar": {
     "ct_flex": "نُنفّذ التنظيف أيضًا في الصباح الباكر والمساء وعطلة نهاية الأسبوع – حسب حاجتك.",
@@ -175,7 +182,14 @@
     "ft_rights": "جميع الحقوق محفوظة.",
     "legal_note": "المعلومات القانونية متوفرة باللغة الألمانية، وهي النسخة المُلزِمة.",
     "close": "إغلاق",
-    "lang_label": "اللغة"
+    "lang_label": "اللغة",
+    "xm_kicker": "عرض عيد الميلاد",
+    "xm_title": "3 ساعات تنظيف منزلي بـ 90 يورو",
+    "xm_sub": "للمنازل الخاصة في مِندن وما حولها.",
+    "xm_senior": "للمتقاعدين: 3 ساعات بـ 80 يورو",
+    "xm_note": "السعر المعتاد يبدأ من 35 يورو للساعة. العرض ساري حتى 31.12.2026.",
+    "xm_btn": "احجز العرض",
+    "xm_call": "اتصل"
   },
   "ku": {
     "ct_flex": "Paqijkirin her wiha serê sibê zû, êvaran û dawiya hefteyê jî – li gorî hewcedariya we.",
@@ -264,7 +278,14 @@
     "ft_rights": "Hemû maf parastî ne.",
     "legal_note": "Agahiyên hiqûqî bi Almanî ne û metna Almanî ya bingehîn e.",
     "close": "Bigire",
-    "lang_label": "Ziman"
+    "lang_label": "Ziman",
+    "xm_kicker": "Pêşniyara Noelê",
+    "xm_title": "3 saet paqijiya malê bi 90 €",
+    "xm_sub": "Ji bo malên taybet li Minden û derdorê.",
+    "xm_senior": "Ji bo teqawîdan: 3 saet bi 80 €",
+    "xm_note": "Bihaya asayî ji 35 € ji bo saetekê dest pê dike. Pêşniyar heta 31.12.2026 derbasdar e.",
+    "xm_btn": "Pêşniyarê bi dest bixe",
+    "xm_call": "Telefon bike"
   },
   "tr": {
     "ct_flex": "Temizlik sabahın erken saatlerinde, akşamları ve hafta sonları da – ihtiyacınıza göre.",
@@ -353,7 +374,14 @@
     "ft_rights": "Tüm hakları saklıdır.",
     "legal_note": "Yasal bilgiler Almancadır ve bağlayıcı olan Almanca metindir.",
     "close": "Kapat",
-    "lang_label": "Dil"
+    "lang_label": "Dil",
+    "xm_kicker": "Noel kampanyası",
+    "xm_title": "3 saat ev temizliği 90 €",
+    "xm_sub": "Minden ve çevresindeki özel haneler için.",
+    "xm_senior": "Emekliler için: 3 saat 80 €",
+    "xm_note": "Normal fiyat saati 35 €'dan başlar. Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "xm_btn": "Teklifi al",
+    "xm_call": "Ara"
   },
   "en": {
     "ct_flex": "Cleaning also early in the morning, in the evening and at weekends – whenever suits you.",
@@ -442,7 +470,14 @@
     "ft_rights": "All rights reserved.",
     "legal_note": "The legal information is provided in German, which is binding.",
     "close": "Close",
-    "lang_label": "Language"
+    "lang_label": "Language",
+    "xm_kicker": "Christmas offer",
+    "xm_title": "3 hours of home cleaning for €90",
+    "xm_sub": "For private households in Minden and the surrounding area.",
+    "xm_senior": "For pensioners: 3 hours for €80",
+    "xm_note": "Regular price from €35 per hour. Offer valid until 31 December 2026.",
+    "xm_btn": "Claim the offer",
+    "xm_call": "Call"
   },
   "fr": {
     "ct_flex": "Interventions aussi tôt le matin, le soir et le week-end – selon vos besoins.",
@@ -531,6 +566,13 @@
     "ft_rights": "Tous droits réservés.",
     "legal_note": "Les informations légales sont rédigées en allemand, version qui fait foi.",
     "close": "Fermer",
-    "lang_label": "Langue"
+    "lang_label": "Langue",
+    "xm_kicker": "Offre de Noël",
+    "xm_title": "3 heures de ménage à domicile pour 90 €",
+    "xm_sub": "Pour les particuliers à Minden et alentours.",
+    "xm_senior": "Pour les retraités : 3 heures pour 80 €",
+    "xm_note": "Tarif normal à partir de 35 € par heure. Offre valable jusqu'au 31 décembre 2026.",
+    "xm_btn": "Profiter de l'offre",
+    "xm_call": "Appeler"
   }
 }

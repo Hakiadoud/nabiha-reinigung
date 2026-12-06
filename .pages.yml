@@ -122,6 +122,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
@@ -213,6 +220,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
@@ -304,6 +318,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
@@ -395,6 +416,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
@@ -486,6 +514,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
@@ -577,6 +612,13 @@ content:
           - { name: hero_sub, label: "hero_sub — Professionelle Reinigung für Büros, Praxen, Treppe", type: text }
           - { name: hero_btn, label: "hero_btn — Kostenloses Angebot anfragen", type: string }
           - { name: hero_wa, label: "hero_wa — Per WhatsApp schreiben", type: string }
+          - { name: xm_kicker, label: "xm_kicker — Weihnachtsangebot", type: string }
+          - { name: xm_title, label: "xm_title — 3 Stunden Haushaltsreinigung für 90 €", type: string }
+          - { name: xm_sub, label: "xm_sub — Für Privathaushalte in Minden und Umgebung.", type: text }
+          - { name: xm_senior, label: "xm_senior — Für Rentnerinnen und Rentner: 3 Stunden für 80 €", type: string }
+          - { name: xm_note, label: "xm_note — Regulärer Preis ab 35 € pro Stunde. Angebot gültig", type: text }
+          - { name: xm_btn, label: "xm_btn — Angebot sichern", type: string }
+          - { name: xm_call, label: "xm_call — Anrufen", type: string }
           - { name: chip1, label: "chip1 — Eingetragen bei der Handwerkskammer Ostwestfalen‑L", type: string }
           - { name: chip2, label: "chip2 — Kostenlose Besichtigung & Angebot", type: string }
           - { name: chip3, label: "chip3 — Wir sprechen Ihre Sprache", type: string }
